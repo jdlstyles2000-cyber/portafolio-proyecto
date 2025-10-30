@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portafolio — Juan de leon</title>
+
+  <!-- Fuentes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+  <meta name="description" content="Portafolio académico con pestañas y enlaces a proyectos de GitHub." />
+</head>
+<body>
+  <!-- Música de fondo (sin autoplay; se activa al primer clic en el botón) -->
+  <audio id="bg-music" preload="none" loop>
+    <source src="assets/music/track.mp3" type="audio/mpeg" />
+    Tu navegador no soporta el elemento de audio.
+  </audio>
+
+  <!-- Botón flotante de música -->
+  <button id="music-toggle" class="music-fab" aria-label="Reproducir música" title="Reproducir/Pausar música">♪</button>
+
+  <div class="shell">
+    <!-- Encabezado -->
+    <header class="hero">
+      <div class="avatar-wrap">
+        <img src="assets/img/foto.jpg" alt="Foto de Ericsson Valencia" class="avatar" />
+      </div>
+      <div class="hero-info">
+        <h1 class="site-title">Juan de leon</h1>
+        <p class="site-subtitle">Portafolio académico — Segundo semestre</p>
+      </div>
+    </header>
+
+    <!-- Navegación por pestañas -->
+    <nav class="tabs" role="tablist" aria-label="Secciones del portafolio">
+      <button class="tab is-active" role="tab" aria-selected="true" aria-controls="about" id="tab-about" data-tab="about">
+        Datos personales
+      </button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="purpose" id="tab-purpose" data-tab="purpose">
+        Misión del proyecto
+      </button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="projects" id="tab-projects" data-tab="projects">
+        Proyectos (GitHub)
+      </button>
+    </nav>
+
+    <!-- Contenido -->
+    <main class="panels">
+      <!-- About -->
+      <section id="about" class="panel is-active" role="tabpanel" aria-labelledby="tab-about" tabindex="-1">
+        <h2 class="panel-title">Perfil</h2>
+        <div class="glass">
+          <ul class="facts">
+            <li><strong>Nombre:</strong> Juan José De León Guzmán — 25 años</li>
+            <li><strong>Carrera:</strong> Ingeniería en Sistemas, UMG (Retalhuleu)</li>
+            <li><strong>Afinidades:</strong> Familia y amigos</li>
+            <li><strong>Intereses:</strong> Musica, Deportes, Lectura</li>
+            <li><strong>Ítem favorito:</strong> Carros</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Propósito -->
+      <section id="purpose" class="panel" role="tabpanel" aria-labelledby="tab-purpose" tabindex="-1" aria-hidden="true">
+        <h2 class="panel-title">Misión del proyecto</h2>
+        <div class="glass">
+          <p>
+            Este proyecto tiene como finalidad demostrar lo aprendido y lo logrado durante el
+            <strong>Segundo Semestre</strong> de la carrera. Su objetivo es consolidar evidencias de aprendizaje,
+            difundir resultados y facilitar la retroalimentación pública.
+          </p>
+          <p>
+            Los enlaces publicados actúan como <strong>registro verificable</strong> del progreso en ejercicios y prácticas.
+          </p>
+        </div>
+      </section>
+
+      <!-- Proyectos -->
+      <section id="projects" class="panel" role="tabpanel" aria-labelledby="tab-projects" tabindex="-1" aria-hidden="true">
+        <h2 class="panel-title">Proyectos en GitHub</h2>
+
+        <!-- Lista estática con 6 botones -->
+        <div class="glass">
+          <ul class="project-grid">
+            <li>
+              <a class="pill" href="https://github.com/jdlstyles2000-cyber/Ejercicio.1/blob/main/Ejercicio%231.txt" target="_blank" rel="noopener">
+                Ejercicio 1
+              </a>
+            </li>
+            <li>
+              <a class="pill" href="https://github.com/jdlstyles2000-cyber/Ejercicio.2/blob/main/Ejercicio%232.txt" target="_blank" rel="noopener">
+                Ejercicio 2
+              </a>
+            </li>
+            <li>
+              <a class="pill" href="https://github.com/jdlstyles2000-cyber/Ejercicio.3/blob/main/Ejercicio%233.txt" target="_blank" rel="noopener">
+                Ejercicio 3
+              </a>
+            </li>
+            <li>
+              <a class="pill" href="https://github.com/jdlstyles2000-cyber/Ejercicio.4/blob/main/Ejercicio%234.txt" target="_blank" rel="noopener">
+                Ejercicio 4
+              </a>
+            </li>
+            <li>
+              <a class="pill" href="https://github.com/jdlstyles2000-cyber/Ejercicio.5/blob/main/Ejercicio%235.txt" target="_blank" rel="noopener">
+                Ejercicio 5
+              </a>
+            </li>
+            <li>
+              <a class="pill" href="https://github.com/jdlstyles2000-cyber/Ejercicio.6/blob/main/Ejercicio%236.txt" target="_blank" rel="noopener">
+                Ejercicio 6
+              </a>
+            </li>
+          </ul>
+
+          <p class="system-hint">✅ <code></code> <code></code>.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Portafolio v1.0 — Juan De Leon</p>
+      <p><small>Diseño glass · Hecho con HTML, CSS y JS</small></p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
